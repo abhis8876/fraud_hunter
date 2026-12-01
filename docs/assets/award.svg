@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 150" width="900" height="150" role="img" aria-labelledby="t d">
+  <title id="t">1st Prize, HireDoor Hackathon</title>
+  <desc id="d">Fraud Hunter India won the 1st prize at the HireDoor Hackathon.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1306"/>
+      <stop offset="1" stop-color="#0d0a14"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b8860b"/>
+      <stop offset="0.35" stop-color="#ffd76a"/>
+      <stop offset="0.5" stop-color="#fff6d0"/>
+      <stop offset="0.65" stop-color="#ffd76a"/>
+      <stop offset="1" stop-color="#b8860b"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffcf4a" stop-opacity="0.2"/>
+      <stop offset="0.5" stop-color="#ffe9a0" stop-opacity="1"/>
+      <stop offset="1" stop-color="#ffcf4a" stop-opacity="0.2"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="3s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="3" y="3" width="894" height="144" rx="26" fill="url(#bg)"/>
+  <rect x="3" y="3" width="894" height="144" rx="26" fill="none" stroke="url(#rim)" stroke-width="3"/>
+
+  <!-- trophy -->
+  <g transform="translate(70 75)" filter="url(#glow)">
+    <animateTransform attributeName="transform" type="translate" values="70 75;70 69;70 75" dur="2.4s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="3.2s" repeatCount="indefinite"/>
+      <path d="M-24 -38 H24 V-14 C24 6 12 18 0 18 C-12 18 -24 6 -24 -14 Z" fill="url(#gold)"/>
+      <path d="M-24 -32 C-44 -32 -44 -4 -20 0" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+      <path d="M24 -32 C44 -32 44 -4 20 0" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+      <rect x="-5" y="17" width="10" height="14" fill="url(#gold)"/>
+      <rect x="-20" y="30" width="40" height="9" rx="3" fill="url(#gold)"/>
+      <text x="0" y="-6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-weight="900" font-size="22" fill="#5a3b00">1</text>
+    </g>
+  </g>
+
+  <!-- sparkles -->
+  <g fill="#fff3c4">
+    <path d="M128 30 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z"><animate attributeName="opacity" values="0;1;0" dur="1.8s" repeatCount="indefinite"/></path>
+    <path d="M34 112 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z"><animate attributeName="opacity" values="0;1;0" dur="2.3s" begin="0.6s" repeatCount="indefinite"/></path>
+    <path d="M846 36 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"><animate attributeName="opacity" values="0;1;0" dur="2s" begin="0.3s" repeatCount="indefinite"/></path>
+    <path d="M812 116 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z"><animate attributeName="opacity" values="0;1;0" dur="1.6s" begin="1s" repeatCount="indefinite"/></path>
+  </g>
+
+  <text x="160" y="64" font-family="Segoe UI, Inter, Arial, sans-serif" font-weight="900" font-size="42" letter-spacing="1" fill="url(#gold)">1ST PRIZE WINNER</text>
+  <text x="162" y="104" font-family="Segoe UI, Inter, Arial, sans-serif" font-weight="700" font-size="25" fill="#f4f1ea">HireDoor Hackathon</text>
+  <text x="162" y="130" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" fill="#b9b2a2">Fraud Hunter India · real-time risk engine for Indian payments</text>
+
+  <!-- ribbon -->
+  <g transform="translate(790 75)">
+    <circle r="40" fill="none" stroke="url(#gold)" stroke-width="5" stroke-dasharray="8 6">
+      <animateTransform attributeName="transform" type="rotate" values="0;360" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="30" fill="url(#gold)"/>
+    <text y="-2" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-weight="900" font-size="22" fill="#4a3000">#1</text>
+    <text y="16" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-weight="800" font-size="10" fill="#4a3000">WINNER</text>
+  </g>
+</svg>

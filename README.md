@@ -1,10 +1,13 @@
 <div align="center">
 
+<a href="#awards"><img src="docs/assets/award.svg" alt="1st Prize Winner, HireDoor Hackathon" width="100%"></a>
+
 <img src="docs/assets/hero.svg" alt="Fraud Hunter India: every payment gets approve, step-up or decline in about a millisecond, with the reasons attached" width="100%">
 
 **A real-time risk engine for Indian digital payments. It picks the cheapest safe action for every UPI, IMPS, card and ATM payment, and says why in words an analyst or a customer can act on.**
 
-[![tests](https://img.shields.io/github/actions/workflow/status/antrikakashyap/fraud_hunter/ci.yml?branch=main&style=for-the-badge&label=tests&logo=githubactions&logoColor=white)](https://github.com/antrikakashyap/fraud_hunter/actions)
+[![1st Prize · HireDoor Hackathon](https://img.shields.io/badge/%F0%9F%8F%86%201st%20Prize-HireDoor%20Hackathon-ffb000?style=for-the-badge)](#awards)
+[![tests](https://img.shields.io/github/actions/workflow/status/abhis8876/fraud_hunter/ci.yml?branch=main&style=for-the-badge&label=tests&logo=githubactions&logoColor=white)](https://github.com/abhis8876/fraud_hunter/actions)
 [![154 tests](https://img.shields.io/badge/tests-154%20passing-2ec866?style=for-the-badge)](#tests)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776ab?style=for-the-badge&logo=python&logoColor=white)](requirements.txt)
 [![License: MIT](https://img.shields.io/badge/License-MIT-b48cf2?style=for-the-badge)](LICENSE)
@@ -14,7 +17,7 @@
 <br>
 
 [![Open the live console](https://img.shields.io/badge/Open%20the%20live%20console-fraud--hunter--api.onrender.com-3b57f5?style=for-the-badge&logo=render&logoColor=white)](https://fraud-hunter-api.onrender.com/)
-[![Try the demo, no server](https://img.shields.io/badge/Try%20the%20demo-GitHub%20Pages-0f8a66?style=for-the-badge&logo=github&logoColor=white)](https://antrikakashyap.github.io/fraud_hunter/)
+[![Try the demo, no server](https://img.shields.io/badge/Try%20the%20demo-GitHub%20Pages-0f8a66?style=for-the-badge&logo=github&logoColor=white)](https://abhis8876.github.io/fraud_hunter/)
 [![Runs on AWS ECS](https://img.shields.io/badge/Runs%20on-AWS%20ECS-f09a2f?style=for-the-badge&logo=amazonaws&logoColor=white)](#run-it-on-aws)
 [![Watch the 7 minute video](https://img.shields.io/badge/Watch%20the%20video-7%20minutes-cc2f46?style=for-the-badge&logo=youtube&logoColor=white)](docs/demo.mp4)
 
@@ -25,6 +28,10 @@
 <img src="docs/live.png" alt="The live operations console: payments, fraud stopped, an India map and the decision for each payment" width="94%">
 
 </div>
+
+## Awards
+
+**🏆 1st Prize, HireDoor Hackathon.** Fraud Hunter India won first place at the HireDoor Hackathon for a fraud engine that decides every Indian payment (UPI, IMPS, card, ATM) in about a millisecond and explains each decision in plain words.
 
 ## In 30 seconds
 
@@ -119,8 +126,8 @@ Every number carries its source and its caveat in the card. The short version: t
 | | Link | What it is |
 |---|---|---|
 | **Full console** | https://fraud-hunter-api.onrender.com/ | The real engine, all eleven tabs, simulated traffic, Scam Shield, the mule graph, the Live wire, the Real data tab. The free plan sleeps when idle: wait up to a minute on the first load. |
-| **Demo, no server** | https://antrikakashyap.github.io/fraud_hunter/ | One static page that replays recorded decisions. Uploads, the webhook, alerts and the real-data downloads say they need a backend. |
-| **Frontend for the hosted API** | https://antrikakashyap.github.io/fraud_hunter/live/ | The same console served from GitHub Pages, talking to the Render API. |
+| **Demo, no server** | https://abhis8876.github.io/fraud_hunter/ | One static page that replays recorded decisions. Uploads, the webhook, alerts and the real-data downloads say they need a backend. |
+| **Frontend for the hosted API** | https://abhis8876.github.io/fraud_hunter/live/ | The same console served from GitHub Pages, talking to the Render API. |
 | **API reference** | https://fraud-hunter-api.onrender.com/docs | Interactive docs for every endpoint. |
 | **Video** | [`docs/demo.mp4`](docs/demo.mp4) | About 7 minutes, captions only, every major feature. |
 | **Pitch deck** | [`docs/pitch/FraudHunter_pitch.pdf`](docs/pitch/FraudHunter_pitch.pdf) | 12 slides: the problem, the idea, the real numbers with their limits, and the ask. |
@@ -155,7 +162,7 @@ Screenshots from the simulator unless the caption says otherwise. Each links to 
 Python 3.12.
 
 ```bash
-git clone https://github.com/antrikakashyap/fraud_hunter && cd fraud_hunter
+git clone https://github.com/abhis8876/fraud_hunter && cd fraud_hunter
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python -m fh.train                          # ~35 s: simulates 42 days, trains, evaluates, saves artifacts/
